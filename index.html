@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabrina Salsabila — CV Online</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <img src="assets/poto4.jpeg" alt="Foto profil Sabrina Salsabila" />
+    <div class="header-text">
+      <h1>Sabrina Salsabila</h1>
+      <p class="subtitle">Mahasiswi Teknik Informatika</p>
+      <p class="tagline">Web Developer &amp; UI Designer</p>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="Navigasi utama">
+  <a href="#tentang">Tentang</a>
+  <a href="page2.html">Portofolio</a>
+  <a href="#pendidikan">Pendidikan</a>
+  <a href="#keahlian">Keahlian</a>
+  <a href="#kontak">Kontak</a>
+</nav>
+
+<main>
+
+  <section id="tentang" aria-labelledby="h-tentang">
+    <h2 id="h-tentang">Tentang Saya</h2>
+    <div class="about-box">
+      <p>Halo! Saya <strong>Sabrina Salsabila</strong>, mahasiswi semester 4 jurusan <strong>Teknik Informatika</strong> di Universitas Mataram.</p>
+      <p>Saya menyukai dunia <em>web development</em> dan desain UI yang mudah digunakan oleh semua orang.</p>
+      <h3>Info Pribadi</h3>
+      <p>📧 sabrinasalsa@gmail.com</p>
+      <p>📍 Mataram, Nusa Tenggara Barat</p>
+    </div>
+  </section>
+
+  <section id="pendidikan" aria-labelledby="h-pendidikan">
+    <h2 id="h-pendidikan">Riwayat Pendidikan</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Institusi</th>
+            <th>Jenjang</th>
+            <th>Jurusan</th>
+            <th>Tahun</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Universitas Mataram</td>
+            <td>S1</td>
+            <td>Teknik Informatika</td>
+            <td>2024 – Sekarang</td>
+          </tr>
+          <tr>
+            <td>MAN 2 Mataram</td>
+            <td>SMA</td>
+            <td>—</td>
+            <td>2021 – 2024</td>
+          </tr>
+          <tr>
+            <td>MTsN 1 Mataram</td>
+            <td>MTs</td>
+            <td>—</td>
+            <td>2018 – 2021</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="keahlian" aria-labelledby="h-keahlian">
+    <h2 id="h-keahlian">Keahlian</h2>
+
+    <div class="skill">
+      <div class="skill-label"><span>HTML &amp; CSS</span><span>80%</span></div>
+      <div class="bar"><div class="bar-fill" style="width:80%"></div></div>
+    </div>
+    <div class="skill">
+      <div class="skill-label"><span>JavaScript</span><span>70%</span></div>
+      <div class="bar"><div class="bar-fill" style="width:70%"></div></div>
+    </div>
+    <div class="skill">
+      <div class="skill-label"><span>Figma / UI Design</span><span>85%</span></div>
+      <div class="bar"><div class="bar-fill" style="width:85%"></div></div>
+    </div>
+  </section>
+
+  <section id="kontak" aria-labelledby="h-kontak">
+    <h2 id="h-kontak">Hubungi Saya</h2>
+    <form action="#" method="post">
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="nama">Nama Lengkap</label>
+          <input type="text" id="nama" name="nama" placeholder="Nama kamu" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="nama@email.com" required />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="telp">Nomor Telepon</label>
+          <input type="tel" id="telp" name="telp" placeholder="+62 8xx-xxxx-xxxx" />
+        </div>
+        <div class="form-group">
+          <label for="tgl">Tanggal Pertemuan</label>
+          <input type="date" id="tgl" name="tgl" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="topik">Topik</label>
+        <select id="topik" name="topik" required>
+          <option value="">— Pilih topik —</option>
+          <option>Kolaborasi Proyek</option>
+          <option>Freelance</option>
+          <option>Magang</option>
+          <option>Lainnya</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Preferensi Komunikasi</label>
+        <div class="radio-group">
+          <label class="radio-label"><input type="radio" name="komm" value="email" checked /> Email</label>
+          <label class="radio-label"><input type="radio" name="komm" value="wa" /> WhatsApp</label>
+          <label class="radio-label"><input type="radio" name="komm" value="zoom" /> Zoom</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="pesan">Pesan</label>
+        <textarea id="pesan" name="pesan" placeholder="Tulis pesan di sini…" required></textarea>
+      </div>
+
+      <button type="submit">Kirim Pesan ✉</button>
+    </form>
+  </section>
+
+</main>
+
+<footer>
+  <p class="footer-name">Sabrina Salsabila</p>
+  <p class="footer-copy">© 2025 · Teknik Informatika · Universitas Mataram</p>
+</footer>
+
+</body>
+</html>
